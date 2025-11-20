@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motos Más Rápidas y Costosas</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #0f0f0f, #1a1a1a, #222);
+            color: #f0f0f0;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: linear-gradient(90deg, #ff0000, #ff8800);
+            padding: 20px;
+            text-align: center;
+            color: white;
+            box-shadow: 0 0 20px #ff3b3b;
+        }
+
+        h1 {
+            margin: 0;
+            text-shadow: 0 0 10px black;
+        }
+
+        /* FRASE ANIMADA PADRE */
+        .frase-animada {
+            margin-top: 10px;
+            font-size: 1.3em;
+            font-weight: bold;
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            height: 30px;
+            color: #00ffe5;
+            text-shadow: 0 0 10px #00fff7, 0 0 20px #00ffe0;
+        }
+
+        .frase-animada span {
+            display: inline-block;
+            position: absolute;
+            animation: mover 8s linear infinite;
+        }
+
+        @keyframes mover {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        .contenedor {
+            width: 90%;
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .moto {
+            background: #131313;
+            margin-bottom: 25px;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 6px solid #ff3b3b;
+            transition: 0.3s;
+            box-shadow: 0 0 10px #000;
+        }
+
+        .moto:hover {
+            transform: scale(1.02);
+            box-shadow: 0 0 20px #ff3b3b;
+        }
+
+        .moto img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 0 10px black;
+        }
+
+        h2 {
+            color: #ff3b3b;
+        }
+
+        .precio {
+            font-weight: bold;
+            font-size: 1.2em;
+            color: #00ff9d;
+        }
+
+        footer {
+            background: #111;
+            color: #999;
+            text-align: center;
+            padding: 10px;
+            margin-top: 40px;
+            border-top: 2px solid #ff3b3b;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Motos Más Rápidas y Costosas del Mundo</h1>
+
+    <!-- FRASE ANIMADA -->
+    <div class="frase-animada">
+        <span>🏍️ La velocidad es mi destino… el camino es mi libertad. ✨</span>
+    </div>
+</header>
+
+<div class="contenedor">
+
+    <!-- MOTO 1 -->
+    <div class="moto">
+        <h2>Kawasaki Ninja H2R</h2>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Kawasaki_Ninja_H2R_2015.jpg" alt="Kawasaki Ninja H2R">
+        <p><strong>Velocidad máxima:</strong> 400 km/h</p>
+        <p class="precio">Precio: $56,000 USD</p>
+    </div>
+
+    <!-- MOTO 2 -->
+    <div class="moto">
+        <h2>Dodge Tomahawk</h2>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Dodge_Tomahawk.jpg" alt="Dodge Tomahawk">
+        <p><strong>Velocidad teórica:</strong> 560 km/h</p>
+        <p class="precio">Precio: $550,000 USD</p>
+    </div>
+
+    <!-- MOTO 3 -->
+    <div class="moto">
+        <h2>BMW M 1000 RR</h2>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/BMW_M1000RR.jpg" alt="BMW M1000RR">
+        <p><strong>Velocidad máxima:</strong> 306 km/h</p>
+        <p class="precio">Precio: $33,000 USD</p>
+    </div>
+
+    <!-- MOTO 4 -->
+    <div class="moto">
+        <h2>Honda CBR1000RR-R Fireblade SP</h2>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/Honda_CBR1000RR-R.jpg" alt="CBR1000RR-R">
+        <p><strong>Velocidad máxima:</strong> 299 km/h</p>
+        <p class="precio">Precio: $28,500 USD</p>
+    </div>
+
+    <!-- MOTO 5 -->
+    <div class="moto">
+        <h2>Ducati Panigale V4 R</h2>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/eb/Ducati_Panigale_V4_R.jpg" alt="Panigale V4 R">
+        <p><strong>Velocidad máxima:</strong> 320 km/h</p>
+        <p class="precio">Precio: $45,000 USD</p>
+    </div>
+
+    <!-- MOTO 6 -->
+    <div class="moto">
+        <h2>Yamaha YZF-R1M</h2>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Yamaha_YZF-R1M.jpg" alt="YZF-R1M">
+        <p><strong>Velocidad máxima:</strong> 299 km/h</p>
+        <p class="precio">Precio: $26,000 USD</p>
+    </div>
+
+</div>
+
+<footer>
+    © 2025 Página de Motos — Diseñada por ChatGPT
+</footer>
+
+</body>
+</html>
